@@ -3,6 +3,8 @@
 ---
 ## Searching
 
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/search_section.png)
+
 ---
 ### Global Text Search
 
@@ -35,7 +37,7 @@ For select brain regions, in addition to connectivity information, gene expressi
 
 #### Metrics filters
 
-![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/metrics_bar.png)
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/metrics_bar2.png)
 
 * iConnectome cases
 * iConnectome map cases
