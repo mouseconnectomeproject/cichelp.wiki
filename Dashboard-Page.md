@@ -44,12 +44,13 @@ For select brain regions, in addition to connectivity information, gene expressi
 * Cases available for gene expression data on UCSD web portal
 
 
+<!--
 <br>
 Below is demo for switching categories while searching. When Injection Sites category is selected, user can feel free to type in the site acronym or full-name and still be able to filter the table content seamlessly. When typing, use the suggestions for quick access of required information.
 <br>
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/injection_site_filter2.gif)
-
+-->
 
 
 
