@@ -57,7 +57,7 @@ Below is demo for switching categories while searching. When Injection Sites cat
 
 ### Table
 
-![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/table_section.png)
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/gallery.png)
 
 #### Columns
 
@@ -66,6 +66,7 @@ Below is demo for switching categories while searching. When Injection Sites cat
 * Projects and navigation buttons
 * Image gallery
 
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/search_section.png)
 
 #### Navigating to viewers
 
