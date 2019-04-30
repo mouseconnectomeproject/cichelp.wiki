@@ -19,7 +19,8 @@ Global Search helps you to filter your table data based on different categories 
 <br>
 Below is demo for switching categories while searching. When Injection Sites category is selected, user can feel free to type in the site acronym or full-name and still be able to filter the table content seamlessly. When typing, use the suggestions for quick access of required information.
 <br>
-![global_search](/uploads/1edf7a70099ffe382e10ec782a93eb2a/global_search.gif)
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/injection_site_filter2.gif)
+
 
 ---
 
