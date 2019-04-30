@@ -22,6 +22,8 @@ Anterograde tracers injected into a region of interest label the region's output
 
 ### Filters
 
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/filters.png)
+
 #### Project (# of cases)
 
 Select the name of a project to get a list of its associated cases. For example, choosing Hippocampus will return all tracer injection cases that were used to assess the connectivity architecture of the hippocampus.
@@ -32,6 +34,8 @@ For select brain regions, in addition to connectivity information, gene expressi
 <br>
 
 #### Metrics filters
+
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/metrics_bar.png)
 
 * iConnectome cases
 * iConnectome map cases
@@ -51,6 +55,8 @@ Below is demo for switching categories while searching. When Injection Sites cat
 
 ### Table
 
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/table_section.png)
+
 #### Columns
 
 * Case ID
@@ -66,6 +72,8 @@ Below is demo for switching categories while searching. When Injection Sites cat
 
 
 #### Metrics
+
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/metrics_bar.png)
 
 * Total number of cases
 * Number of injection sites
