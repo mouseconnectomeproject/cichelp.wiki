@@ -77,7 +77,7 @@ Below is demo for switching categories while searching. When Injection Sites cat
 
 * iConnectome Cell Type Viewer
 
-When the users want to view a specific case on the iConnectome Viewer, click on the "case id" bubble will open up a new window to view the case of your interest.
+When you want to view a specific case on the iConnectome Viewer, click on the "case id" bubble will open up a new window to view the case of your interest.
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_viewer_750_460.gif)
 
@@ -85,13 +85,15 @@ When the users want to view a specific case on the iConnectome Viewer, click on 
 
 Navigation to the iConnectome Cell Type Map Viewer has two different options to view the labelings.
 
-First, similar to the iConnectome Cell Type Viewer navigation, the users can chose a specific interest of a case by clicking "case id" bubble.  The bubble will open up a new window to view the case of your interest.
+First, similar to the iConnectome Cell Type Viewer navigation, you can chose a specific interest of a case by clicking on a "case id" bubble.  The bubble will open up a new window to view the case of your interest.
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_map_viewer1_750_460.gif)
 
-Second, the users can pick the labels of the tracers of interested case(s).  Selected cases will appear on the cart when the hamburger is clicked.  After the users verifies the combination of labelings to view, click on the view button will open a viewer window.
+Second, you can pick the labels of the tracers of interested case(s).  Selected cases will appear on the cart when the hamburger is clicked.  After you verifies or change the combination of labelings to view, click on the view button and open a viewer window to view the combination of labelings.
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_map_viewer2_750_460.gif)
+
+
 
 #### Metrics
 
