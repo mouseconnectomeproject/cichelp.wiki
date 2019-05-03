@@ -83,11 +83,12 @@ Below is demo for switching categories while searching. When Injection Sites cat
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/metrics_bar.png)
 
-* Total number of cases
-* Number of injection sites
-* Number of pathways
-* Number of cases available on iConnectome Viewer
-* Number of cases available on iConnectome Map Viewer
-* Number of cases which injection sites are available for the gene expression data at UCSD site
+* Total cases: Total number of cases available on the Mouse Connectome Project data repository.
+* Injection sites: Total number of injection sites.
+* Pathways: Total number of projection pathways.
+
+* iConnectome: Total number of cases which are available to view in iConnectome Cell Type Viewer.
+* Map: Total number of cases which are available to view in iConnectome Cell Type Map Viewer.
+* Gene: Total number of cases which are available to view the gene expression data of the injection sites regions on UCSD web portal.
 
 
