@@ -44,9 +44,9 @@ For select brain regions, in addition to connectivity information, gene expressi
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/metrics_bar2.png)
 
-* iConnectome cases
-* iConnectome map cases
-* Cases available for gene expression data on UCSD web portal
+* iConnectome: Total number of cases which are available to view in iConnectome Cell Type Viewer.
+* Map: Total number of cases which are available to view in iConnectome Cell Type Map Viewer.
+* Gene: Total number of cases which are available to view the gene expression data of the injection sites regions on UCSD web portal.
 
 
 <!--
