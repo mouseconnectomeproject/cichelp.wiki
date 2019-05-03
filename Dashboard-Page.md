@@ -3,7 +3,6 @@
 ---
 ## Searching
 
----
 ### Global Text Search
 
 Global Search helps you to filter your table data based on different categories like Injection Site, Tracers, Case Ids. You can select any category from the dropdown and type in some text that matches the selected category with the help of auto complete drop down.
