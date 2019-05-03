@@ -3,8 +3,6 @@
 ---
 ## Searching
 
-![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/search_section.png)
-
 ---
 ### Global Text Search
 
