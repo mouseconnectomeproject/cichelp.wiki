@@ -75,13 +75,21 @@ Below is demo for switching categories while searching. When Injection Sites cat
 
 #### Navigating to viewers
 
-* iConnectome Viewer
+* iConnectome Cell Type Viewer
+
+When the users want to view a specific case on the iConnectome Viewer, click on the "case id" bubble will open up a new window to view the case of your interest.
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_viewer_750_460.gif)
 
-* iConnectome Map Viewer
+* iConnectome Cell Type Map Viewer
+
+Navigation to the iConnectome Cell Type Map Viewer has two different options to view the labelings.
+
+First, similar to the iConnectome Cell Type Viewer navigation, the users can chose a specific interest of a case by clicking "case id" bubble.  The bubble will open up a new window to view the case of your interest.
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_map_viewer1_750_460.gif)
+
+Second, the users can pick the labels of the tracers of interested case(s).  Selected cases will appear on the cart when the hamburger is clicked.  After the users verifies the combination of labelings to view, click on the view button will open a viewer window.
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_map_viewer2_750_460.gif)
 
