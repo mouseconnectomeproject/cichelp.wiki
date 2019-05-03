@@ -76,8 +76,14 @@ Below is demo for switching categories while searching. When Injection Sites cat
 #### Navigating to viewers
 
 * iConnectome Viewer
+
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_viewer_750_460.gif)
+
 * iConnectome Map Viewer
 
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_map_viewer1_750_460.gif)
+
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_map_viewer2_750_460.gif)
 
 #### Metrics
 
