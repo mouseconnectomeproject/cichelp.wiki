@@ -19,11 +19,11 @@ or select tracer for region of interest,
 
 Anterograde tracers injected into a region of interest label the region's output projections. These tracers label axons and their terminal branches. Choose anterograde if you would like to view cases with anterograde tracers in your region of interest that show its output projections. 
 
-![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/viz_search_ant.png)
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/viz_search_ret.png)
 
 <br><br>Retrograde tracers injected into a region of interest label all brain structures that provide input to the region. These tracers label the cell bodies of projection neurons that send inputs to the region of interest. Choose retrograde if you would like to view cases with retrograde tracers in your region of interest that show its input connections.
 
-![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/viz_search_ret.png)
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/viz_search_ant.png)
 
 ---
 
