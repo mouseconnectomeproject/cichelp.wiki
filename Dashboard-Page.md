@@ -81,6 +81,11 @@ When you want to view a specific case on the iConnectome Viewer, click on the "c
 
 ![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_viewer_750_460.gif)
 
+You could also choose a multiple cases by clicking on the "case id" bubbles.  Selected cases will appear on the right side panel.  Once you click the view button, the iConnectome Cell Type Viewer will appear to view the cases of your selection.
+
+![global_search](https://github.com/mouseconnectomeproject/cichelp/blob/master/navigate_to_iconnectome_viewer2_750_460.gif)
+
+
 * iConnectome Cell Type Map Viewer
 
 Navigation to the iConnectome Cell Type Map Viewer has two different options to view the labelings.
