@@ -1,0 +1,92 @@
+# CEMBA web portal help
+
+## :goal: Use Cases
+
+* [ ] Use tabular data to identify the available projections of TRIO tracing.
+* [ ] Use CCFv3, Marga drawings, and ARA to identify and visualize the contrast of regions of interests.
+* [ ] Provide entry points to molecule data (Eran’s group portal) and anatomy data (Hongwei’s group portal).
+* [ ] Sagittal Brain Navigator to see the scope of slices on a sagittal plane.
+
+---
+
+## :gear:  GUI
+
+* [ ] 🧠 Projections table of the TRIO tracing (EnvA Rabies, AAV2retro)
+* [ ] 🧠 ARA images
+    * Levels (39, 46, 51)
+* [ ] 🧠 CCF images and Marga drawings
+    * Slices (3, 4, 5)
+    * Drawings (3A~3F, 4A~4H, 5A~5J)
+    * ARA Levels (33~39, 39~45, 45~51)
+* [ ] 🧠 Sagittal Brain Navigator
+
+**💉TRIO tracers**
+```
+* Env Rabies
+  * EnvA G-deleted rabies RVdG-4mCherry
+  * AAV8-hSyn-FLEX-TVA-P2A-GFP-2A-oG
+* AAV (AAV2retro)
+   * AAVretro-EF1a-Cre
+```
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section3_ARA_MOP](https://github.com/mouseconnectomeproject/cichelp/blob/master/section3_ARA_MOP.png) | ![section3_CCF_MOP](https://github.com/mouseconnectomeproject/cichelp/blob/master/section3_CCF_MOP.png) |
+
+*ARA Level 39 / CEMBA CCF Slice 3 and Marga drawings (3A~3F)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section4_ARA_MOP](https://github.com/mouseconnectomeproject/cichelp/blob/master/section4_ARA_MOP.png) | ![section4_CCF_MOP](https://github.com/mouseconnectomeproject/cichelp/blob/master/section4_CCF_MOP.png) |
+
+*ARA Level 46 / CEMBA CCF Slice 4 and Marga drawings (4A~4H)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section5_ARA_MOP](https://github.com/mouseconnectomeproject/cichelp/blob/master/section5_ARA_MOP.png) | ![section5_CCF_MOP](https://github.com/mouseconnectomeproject/cichelp/blob/master/section5_CCF_MOP.png) |
+
+*ARA Level 51 / CEMBA CCF Slice 5 and Marga drawings (5A~5J)*
+<br><br>
+
+
+
+---
+
+## :link:   Link
+
+![trio_tracing_table](https://github.com/mouseconnectomeproject/cichelp/blob/master/trio_tracing_table.png)
+
+*Dark grayed cell will give an user an option to jump*
+
+<br><br><br>
+
+![Data Repository of the Conectome Data -- Dashboard Page](https://github.com/mouseconnectomeproject/cichelp/blob/master/dashboard_page_from_cemba_portal.png)
+
+*Data Repository of our published cases (Dashboard page)*
+
+
+<br><br><br>
+
+![Gene methylation web portal](https://github.com/mouseconnectomeproject/cichelp/blob/master/brainome_web_portal.png)
+
+*Gene methylation web portal (Brainome portal)*
+
+<br><br><br>
+
+
+
+
+---
+
+## :robot:  Run
+
+![cemba_portal_walkthrough](https://github.com/mouseconnectomeproject/cichelp/blob/master/cemba_portal_walkthrough.gif)
+
+![CEMBA Web Portal](http://www.mouseconnectome.org/Dinoskin/page/cemba)
+
+---
