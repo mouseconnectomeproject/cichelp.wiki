@@ -69,6 +69,7 @@
 
 *Data Repository of our published cases (Dashboard page)*
 
+_Note: Data will be available upon publication._
 
 <br><br><br>
 
