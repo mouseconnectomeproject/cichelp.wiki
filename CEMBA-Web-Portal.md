@@ -1,6 +1,6 @@
 # CEMBA web portal help
 
-## :goal: Use Cases
+## 🥅 Use Cases
 
 * [ ] Use tabular data to identify the available projections of TRIO tracing.
 * [ ] Use CCFv3, Marga drawings, and ARA to identify and visualize the contrast of regions of interests.
@@ -87,6 +87,6 @@
 
 ![cemba_portal_walkthrough](https://github.com/mouseconnectomeproject/cichelp/blob/master/cemba_portal_walkthrough.gif)
 
-![CEMBA Web Portal](http://www.mouseconnectome.org/Dinoskin/page/cemba)
+[CEMBA Web Portal](http://www.mouseconnectome.org/Dinoskin/page/cemb)
 
 ---
