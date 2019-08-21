@@ -16,8 +16,8 @@
     * Levels (39, 46, 51)
 * [ ] 🧠 CCF images and Marga drawings
     * Slices (3, 4, 5)
-    * Drawings (3A~3F, 4A~4H, 5A~5J)
-    * ARA Levels (33~39, 39~45, 45~51)
+    * Drawings (3A-3F, 4A-4H, 5A-5J)
+    * ARA Levels (33-39, 39-45, 45-51)
 * [ ] 🧠 Sagittal Brain Navigator
 
 **💉TRIO tracers**
