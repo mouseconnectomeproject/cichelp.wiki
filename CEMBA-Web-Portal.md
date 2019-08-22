@@ -4,7 +4,7 @@
 
 * [ ] Use tabular data to identify the available projections of TRIO tracing.
 * [ ] Use CCFv3, Marga drawings, and ARA to identify and visualize the contrast of regions of interests.
-* [ ] Provide entry points to molecule data (Eran’s group portal) and anatomy data (Hongwei’s group portal).
+* [ ] Provide entry points to molecule data and anatomy data.
 * [ ] Sagittal Brain Navigator to see the scope of slices on a sagittal plane.
 
 ---
