@@ -32,6 +32,22 @@
 
 | ARA | CCF |
 | ------ | ------ |
+| ![section1_ARA_MOs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section1_ARA_MOs.png) | ![section1_CCF_MOs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section1_CCF_MOs.png) |
+
+*ARA Level 27 / CEMBA CCF Slice 1 and Marga drawings (1A~1C)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section2_ARA_MOs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section2_ARA_MOs.png) | ![section2_CCF_MOs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section2_CCF_MOs.png) |
+
+*ARA Level 33 / CEMBA CCF Slice 2 and Marga drawings (2A~2E)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
 | ![section3_ARA_MOP](https://github.com/mouseconnectomeproject/cichelp/blob/master/section3_ARA_MOP.png) | ![section3_CCF_MOP](https://github.com/mouseconnectomeproject/cichelp/blob/master/section3_CCF_MOP.png) |
 
 *ARA Level 39 / CEMBA CCF Slice 3 and Marga drawings (3A~3F)*
@@ -54,6 +70,89 @@
 <br><br>
 
 
+| ARA | CCF |
+| ------ | ------ |
+| ![section6_ARA_SSs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section6_ARA_SSs.png) | ![section6_CCF_SSs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section6_CCF_SSs.png) |
+
+*ARA Level 57 / CEMBA CCF Slice 6 and Marga drawings (6A~6H)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section7_ARA_SSs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section7_ARA_SSs.png) | ![section7_CCF_SSs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section7_CCF_SSs.png) |
+
+*ARA Level 63 / CEMBA CCF Slice 7 and Marga drawings (7A~7J)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section8_ARA_SSs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section8_ARA_SSs.png) | ![section8_CCF_SSs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section8_CCF_SSs.png) |
+
+*ARA Level 69 / CEMBA CCF Slice 8 and Marga drawings (8A~8L)*
+<hr><br><br><br>
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section9_ARA_SSp_SSs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section9_ARA_SSp_SSs.png) | ![section1_CCF_SSP_SSs](https://github.com/mouseconnectomeproject/cichelp/blob/master/section9_CCF_SSp_SSs.png) |
+
+*ARA Level 75 / CEMBA CCF Slice 9 and Marga drawings (9A~9L)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section10_ARA_AUDd](https://github.com/mouseconnectomeproject/cichelp/blob/master/section10_ARA_AUDd.png) | ![section10_CCF_AUDd](https://github.com/mouseconnectomeproject/cichelp/blob/master/section10_CCF_AUDd.png) |
+
+*ARA Level 81 / CEMBA CCF Slice 10 and Marga drawings (10A~10J)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section11_ARA_AUDpo](https://github.com/mouseconnectomeproject/cichelp/blob/master/section11_ARA_AUDpo.png) | ![section11_CCF_AUDpo](https://github.com/mouseconnectomeproject/cichelp/blob/master/section11_CCF_AUDpo.png) |
+
+*ARA Level 87 / CEMBA CCF Slice 11 and Marga drawings (11A~11K)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section12_ARA_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section12_ARA_ENTI.png) | ![section12_CCF_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section12_CCF_ENTI.png) |
+
+*ARA Level 91 / CEMBA CCF Slice 12 and Marga drawings (12A~12J)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section13_ARA_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section13_ARA_ENTI.png) | ![section13_CCF_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section13_CCF_ENTI.png) |
+
+*ARA Level 99 / CEMBA CCF Slice 13 and Marga drawings (13A~13F)*
+<hr><br><br><br>
+
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section14_ARA_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section14_ARA_ENTI.png) | ![section14_CCF_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section14_CCF_ENTI.png) |
+
+*ARA Level 105 / CEMBA CCF Slice 14 and Marga drawings (14A~14D)*
+<hr><br><br><br>
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section15_ARA_MY](https://github.com/mouseconnectomeproject/cichelp/blob/master/section15_ARA_MY.png) | ![section15_CCF_MY](https://github.com/mouseconnectomeproject/cichelp/blob/master/section15_CCF_MY.png) |
+
+*ARA Level 111 / CEMBA CCF Slice 15 and Marga drawings (15B~15C)*
+<hr><br><br><br>
+
+| ARA | CCF |
+| ------ | ------ |
+| ![section16_ARA_MY](https://github.com/mouseconnectomeproject/cichelp/blob/master/section16_ARA_MY.png) | ![section16_CCF_MY](https://github.com/mouseconnectomeproject/cichelp/blob/master/section16_CCF_MY.png) |
+
+*ARA Level 117 / CEMBA CCF Slice 16 and Marga drawings (16A, 16C)*
+<hr><br><br><br>
 
 ---
 
