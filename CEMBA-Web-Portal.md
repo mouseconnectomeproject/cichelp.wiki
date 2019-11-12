@@ -135,7 +135,7 @@
 
 | ARA | CCF |
 | ------ | ------ |
-| ![section14_ARA_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section14_ARA_ENTI.png) | ![section14_CCF_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section14_CCF_ENTI.png) |
+| ![section14_ARA_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section14_ARA_DTN.png) | ![section14_CCF_ENTI](https://github.com/mouseconnectomeproject/cichelp/blob/master/section14_CCF_DTN.png) |
 
 *ARA Level 105 / CEMBA CCF Slice 14 and Marga drawings (14A~14D)*
 <hr><br><br><br>
