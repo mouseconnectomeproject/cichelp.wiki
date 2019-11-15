@@ -17,8 +17,10 @@
 * [ ] 🧠 CCF images and Marga drawings
     * Slices (1-16)
     * Drawings (1A-1C, 2A-2E, 3A-3F, 4A-4H, 5A-5J, 6A-6H, 7A-7J, 8A-8L, 9A-9L,<br>10A-10J, 11A-11K, 12A-12J, 13A-13F, 14A-14D, 15B-15C, 16A~16C)
-    * ARA Levels (21-27, 27-33, 33-39, 39-45, 45-51, 51-57, 57-63, 63-69,<br>69-75, 75-81, 81-87, 87-91, 91-97, 97-103, 103-109, 109-115, 115-121)
+    * ARA Levels (21-27, 27-33, 33-39, 39-45, 45-51, 51-57, 57-63, 63-69,<br>69-75, 75-81, 81-87, 87-93, 93-97, 97-103, 103-109, 109-115, 115-121)
 * [ ] 🧠 Sagittal Brain Navigator
+
+![Sagittal brain navigator diagram](https://github.com/mouseconnectomeproject/cichelp/blob/master/BrainNavigatorDiagram.png)
 
 **💉TRIO tracers**
 ```
