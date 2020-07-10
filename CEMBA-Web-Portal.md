@@ -189,6 +189,6 @@ _Note: Data will be available upon publication._
 
 ![cemba_portal_walkthrough](https://github.com/mouseconnectomeproject/cichelp/blob/master/cemba_portal_walkthrough.gif)
 
-[CEMBA Web Portal](http://www.mouseconnectome.org/Dinoskin/page/cemb)
+[CEMBA Web Portal](http://www.mouseconnectome.org/Dinoskin/page/cemba)
 
 ---
